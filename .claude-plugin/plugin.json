@@ -1,0 +1,9 @@
+{
+  "name": "ocado",
+  "description": "Fill your Ocado basket from a plain-English shopping list, using your own Chrome (already logged in). Stops before checkout.",
+  "version": "2.0.0",
+  "author": { "name": "rtilleard" },
+  "homepage": "https://github.com/rtilleard/ocado-claude-skill",
+  "repository": "https://github.com/rtilleard/ocado-claude-skill",
+  "keywords": ["ocado", "groceries", "shopping", "chrome", "browser"]
+}

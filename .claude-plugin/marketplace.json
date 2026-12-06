@@ -1,0 +1,12 @@
+{
+  "name": "ocado-claude-skill",
+  "owner": { "name": "rtilleard" },
+  "plugins": [
+    {
+      "name": "ocado",
+      "description": "Fill your Ocado basket from a plain-English shopping list, using your own Chrome. Stops before checkout.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
